@@ -1,4 +1,4 @@
-\version "2.18.2"
+\version "2.22.0"
 
 \include "../Noten/dynamicparams.ly"
 \include "../../formatangaben.ly"
@@ -791,10 +791,10 @@ bassNotenGloriaMozartBDur = \optionalTranspose \relative c {
   as!8 as8 as4 as4 |
   g4 g4 r4 |
   r8  c8_\tweak X-offset #-3 _\f es4 c4 |
-  r8 g8 g8. g16 g4 |
+  r8 g'8 g8. g16 g4 |
   g4 g4 g8 g8 \mBreak |
   g8([ as8]) as4 r4 |
-  as'2_\tweak X-offset #-3 \p as4 |
+  as2_\tweak X-offset #-3 \p as4 |
   a!4( bes4 e,4) |
   fis4( g4) cis,4 |
   d4 d4 r4 |

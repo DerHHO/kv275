@@ -1,4 +1,4 @@
-\version "2.18.2"
+\version "2.22.0"
 #(ly:set-option 'relative-includes #t)
 
 #(set! paper-alist (cons '("Marschbuch" . (cons (* 148.5 mm) (* 120 mm)) ) paper-alist))
@@ -44,7 +44,7 @@
   }
   
   \optionalTranspose { 
-    \compressFullBarRests
+    \compressEmptyMeasures
     \transpose c c \orgelsystemKyrieMozartBDur 
   }
 }
@@ -55,7 +55,7 @@
   }
   
   \optionalTranspose { 
-    \compressFullBarRests
+    \compressEmptyMeasures
     \transpose c c \orgelsystemGloriaMozartBDur 
   }
 }
@@ -66,7 +66,7 @@
   }
   
   \optionalTranspose { 
-    \compressFullBarRests
+    \compressEmptyMeasures
     \transpose c c \orgelsystemCredoMozartBDur 
   }
 }
@@ -77,7 +77,7 @@
   }
   
   \optionalTranspose { 
-    \compressFullBarRests
+    \compressEmptyMeasures
     \transpose c c \orgelsystemSanctusMozartBDur 
   }
 }
@@ -88,7 +88,7 @@
   }
   
   \optionalTranspose { 
-    \compressFullBarRests
+    \compressEmptyMeasures
     \transpose c c \orgelsystemBenedictusMozartBDur 
   }
 }
@@ -99,7 +99,7 @@
   }
   
   \optionalTranspose { 
-    \compressFullBarRests
+    \compressEmptyMeasures
     \transpose c c \orgelsystemAgnusMozartBDur 
   }
 }

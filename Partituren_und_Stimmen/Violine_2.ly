@@ -1,4 +1,4 @@
-\version "2.18.2"
+\version "2.22.0"
 #(ly:set-option 'relative-includes #t)
 
 #(set! paper-alist (cons '("Marschbuch" . (cons (* 148.5 mm) (* 120 mm)) ) paper-alist))
@@ -64,7 +64,7 @@ bookTitleMarkup = \bookTitleMarkupQRFullPage
 
     \new Staff <<
       \new Voice {
-        \compressFullBarRests
+        \compressEmptyMeasures
         \clef "treble"
         { \transpose c c \violineIINotenKyrieMozartBDur }
       }
@@ -80,7 +80,7 @@ bookTitleMarkup = \bookTitleMarkupQRFullPage
 
     \new Staff <<
       \new Voice {
-        \compressFullBarRests
+        \compressEmptyMeasures
         \clef "treble"
         { \transpose c c \violineIINotenGloriaMozartBDur }
       }
@@ -96,7 +96,7 @@ bookTitleMarkup = \bookTitleMarkupQRFullPage
 
     \new Staff <<
       \new Voice {
-        \compressFullBarRests
+        \compressEmptyMeasures
         \clef "treble"
         { \transpose c c \violineIINotenCredoMozartBDur }
       }
@@ -112,7 +112,7 @@ bookTitleMarkup = \bookTitleMarkupQRFullPage
 
     \new Staff <<
       \new Voice {
-        \compressFullBarRests
+        \compressEmptyMeasures
         \clef "treble"
         { \transpose c c \violineIINotenSanctusMozartBDur }
       }
@@ -128,7 +128,7 @@ bookTitleMarkup = \bookTitleMarkupQRFullPage
 
     \new Staff <<
       \new Voice {
-        \compressFullBarRests
+        \compressEmptyMeasures
         \clef "treble"
         { \transpose c c \violineIINotenBenedictusMozartBDur }
       }
@@ -144,7 +144,7 @@ bookTitleMarkup = \bookTitleMarkupQRFullPage
 
     \new Staff <<
       \new Voice {
-        \compressFullBarRests
+        \compressEmptyMeasures
         \clef "treble"
         { \transpose c c \violineIINotenAgnusMozartBDur }
       }

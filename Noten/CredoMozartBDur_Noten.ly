@@ -1,4 +1,4 @@
-\version "2.18.2"
+\version "2.22.0"
 
 \include "../Noten/dynamicparams.ly"
 \include "../../formatangaben.ly"
@@ -498,7 +498,7 @@ altNotenCredoMozartBDur = \optionalTranspose \relative c' {
   e,1\p \mBreak | % 207
 
   es!4. es8 es4 r4 | % 208
-  r4 f8_\tweak X-offset #-3 _\f a8 bes4 c8 c8 | % 209
+  r4 f8_\tweak X-offset #-3 _\f a8 bes4 c8 a8 | % 209
   a8 c8 f,2 f4 |
   f4 r4 r2 \mBreak | % 211
   f4 r8 a8 bes8 g8 a4 | % 212
@@ -730,9 +730,8 @@ tenorTextCredoMozartBDur = \lyricmode {
 bassNotenCredoMozartBDur = \optionalTranspose \relative c {
   \globalCredoMozartBDur
   \globalChorCredoMozartBDur
-  bes4 bes4 r8 f8 a8 c8
-  | % 153
-  a4 f4 r8 bes8
+  bes4 bes4 r8 f'8 a8 c8 | % 153
+  a4 f4 r8 bes,8
   d8 f8 | % 154
   bes4 bes8 bes8 es,4 d4
   \mBreak | % 155
@@ -819,8 +818,8 @@ bassNotenCredoMozartBDur = \optionalTranspose \relative c {
   f4 f4 f4 f4 | % 232
   f2.\p f4 \mBreak | % 233
   f8([ ges8 f8 ges8]) f4 r4 | % 234
-  r8_\f bes,8 d8 bes8 r8 f8 a8 c8 | % 235
-  r8 f8 a8 f8 r8 bes,8 d8 f8 \mBreak | % 236
+  r8_\f bes,8 d8 bes8 r8 f'8 a8 c8 | % 235
+  r8 f,8 a8 f8 r8 bes,8 d8 f8 \mBreak | % 236
   bes8. bes,16 bes4 es4( d4) | % 237
   c4 bes4 es4. es8 | % 238
   f8([ es8 d8 c8] bes8) g'8 es8([ f8]) \mBreak | % 239

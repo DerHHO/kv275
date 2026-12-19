@@ -1,4 +1,4 @@
-\version "2.18.2"
+\version "2.22.0"
 
 \include "../Noten/dynamicparams.ly"
 \include "../../formatangaben.ly"
@@ -669,7 +669,7 @@ sopranTextAgnusMozartBDur = \lyricmode {
 altNotenAgnusMozartBDur = \optionalTranspose \relative c' {
   \globalAgnusMozartBDur
   \globalChorAgnusMozartBDur
-  r2 bes8([_\tweak X-offset #-4 _\klammerForteMarkup b8]) c8([cis8]) | % 111
+  r2 bes8([_\tweak X-offset #-4 _\klammerForteMarkup b8 c8] ) cis8 | % 111
   d2 d4 d4 | % 112
   c!4 c8 c8 c8 bes!8 r8 f'8 | % 113
   bes8([ a8 g8]) g8 f4 f4 | % 114
